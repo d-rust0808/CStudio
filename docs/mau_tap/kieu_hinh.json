@@ -1,0 +1,14 @@
+{
+ "ten": "Pip làm người dẫn, đi cùng người thật trong cảnh thật (mặc định từ 25/12/2026)",
+ "ghi_chu": "Chỉ là kiểu mặc định chép vào tips.json khi tạo tập mới. Muốn tập nào khác thì sửa frame_end, prompt_end, cast, host ngay trong tips.json của tập đó; muốn đổi mặc định cho các tập sau thì sửa file này. Không phải sửa code. Ánh sáng, màu, thời đại cố ý để TODO: mỗi tập phải tự chọn theo nội dung, mẹo vặt thì là đời sống năm nay. globe_share là Pip phải có mặt ít nhất bao nhiêu phần thời lượng của mỗi chương, globe_gap là vắng nhiều nhất mấy giây liền; tập nào cố ý ít Pip thì đổi số trong tips.json của tập đó. {country} và {project_id} được máy điền.",
+ "globe_share": 0.5,
+ "globe_gap": 20,
+ "cast": [
+  "_mascot/A_globe.png",
+  "{project_id}/host.png"
+ ],
+ "host": "Character reference sheet for a live-action film, real photograph look, plain light-gray background: one person from {country}, TODO: age, face, hair, everyday clothes that are right for the country. Full body front view on the left, side view in the middle, close-up of the face on the right, the same person in all three. Soft daylight, sharp, 16:9, no text.",
+ "frame": "Picture 1 is the globe character. Picture 2 is the real {country} host. Film frame: TODO: a place and year of its own for this passage, what is in it, the light, what the host does, where the globe stands.",
+ "frame_end": " TODO: the look of this film: year, light, colours, lens. Real people with real skin in a real place. Only the globe is a felt puppet, about 45 cm tall, lit by the same light, with a contact shadow; exactly one host and one globe, as in the pictures. No writing anywhere. 16:9.",
+ "prompt_end": " Picture 1 is the first frame, picture 2 the globe character, picture 3 the host: keep faces, clothes, the globe's design and its 45 cm size identical. ONE single continuous shot: no cut, no dissolve, no change of place. The action happens one time, from start to end, then everyone rests in the new pose. TODO: how the camera moves in this film. Real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing."
+}

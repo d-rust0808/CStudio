@@ -1,0 +1,422 @@
+[
+ {
+  "id": "wave",
+  "pose": "waves hello with one arm high, big smile"
+ },
+ {
+  "id": "point_right",
+  "pose": "points to its left side of the picture edge at right with a straight arm, looking there, smiling"
+ },
+ {
+  "id": "point_left",
+  "pose": "points to the left edge of the picture with a straight arm, looking there, smiling"
+ },
+ {
+  "id": "point_up",
+  "pose": "points straight up with one mitten, eyes looking up, excited"
+ },
+ {
+  "id": "thumbs_up",
+  "pose": "thumb up toward the viewer, winking one eye"
+ },
+ {
+  "id": "surprised",
+  "pose": "jumps back in surprise, mouth open, eyes wide, both mittens raised"
+ },
+ {
+  "id": "think",
+  "pose": "thinks with one mitten on its chin, eyes looking up to the side"
+ },
+ {
+  "id": "idea",
+  "pose": "has an idea, one mitten raised, eyes shining, mouth open with joy"
+ },
+ {
+  "id": "laugh",
+  "pose": "laughs with eyes closed, both mittens on its belly"
+ },
+ {
+  "id": "cry",
+  "pose": "cries sadly, drooping scarf, one mitten wiping an eye"
+ },
+ {
+  "id": "angry",
+  "pose": "angry, frowning, both mittens on its hips"
+ },
+ {
+  "id": "shy",
+  "pose": "shy, looking down, mittens together, one boot turned in"
+ },
+ {
+  "id": "walk_right",
+  "pose": "walks toward the right, side view, mid step, cheerful"
+ },
+ {
+  "id": "walk_left",
+  "pose": "walks toward the left, side view, mid step, cheerful"
+ },
+ {
+  "id": "run_right",
+  "pose": "runs fast toward the right, side view, scarf flying behind"
+ },
+ {
+  "id": "run_left",
+  "pose": "runs fast toward the left, side view, scarf flying behind"
+ },
+ {
+  "id": "jump",
+  "pose": "jumps high for joy, both arms up, boots off the ground"
+ },
+ {
+  "id": "tiptoe",
+  "pose": "sneaks on tiptoe to the right, one mitten at its mouth for silence"
+ },
+ {
+  "id": "sit_front",
+  "pose": "sits on the ground facing the viewer, legs stretched out, relaxed"
+ },
+ {
+  "id": "sit_edge",
+  "pose": "sits as if on the edge of a table, legs hanging down, looking at the viewer"
+ },
+ {
+  "id": "sit_think",
+  "pose": "sits cross-legged, chin resting on both mittens"
+ },
+ {
+  "id": "lie_side",
+  "pose": "lies on its side, propped on one arm, smiling"
+ },
+ {
+  "id": "sleep",
+  "pose": "sleeps standing, eyes closed, leaning slightly, peaceful"
+ },
+ {
+  "id": "stretch",
+  "pose": "stretches after waking up, both arms wide, yawning"
+ },
+ {
+  "id": "push",
+  "pose": "pushes something invisible with both mittens, leaning forward to the right, straining"
+ },
+ {
+  "id": "pull",
+  "pose": "pulls backward with both mittens, leaning back, straining"
+ },
+ {
+  "id": "carry",
+  "pose": "carries a brown cardboard box in both arms"
+ },
+ {
+  "id": "lift",
+  "pose": "lifts both arms above its head as if holding up something heavy"
+ },
+ {
+  "id": "climb",
+  "pose": "climbs upward, seen from the back three-quarter, one arm reaching up"
+ },
+ {
+  "id": "peek",
+  "pose": "peeks out sideways, body leaning to the right, curious wide eyes"
+ },
+ {
+  "id": "hold_glass",
+  "pose": "holds up a clear glass of water in both mittens"
+ },
+ {
+  "id": "hold_spoon",
+  "pose": "holds a big wooden spoon like a staff"
+ },
+ {
+  "id": "hold_cloth",
+  "pose": "wipes in front of it with a folded white cloth"
+ },
+ {
+  "id": "hold_broom",
+  "pose": "sweeps with a small wooden broom"
+ },
+ {
+  "id": "hold_umbrella",
+  "pose": "stands under a small open red umbrella"
+ },
+ {
+  "id": "hold_map",
+  "pose": "studies an open paper map held in both mittens"
+ },
+ {
+  "id": "hold_magnifier",
+  "pose": "looks through a magnifying glass, one eye enlarged"
+ },
+ {
+  "id": "hold_phone",
+  "pose": "takes a picture with a small black phone"
+ },
+ {
+  "id": "hold_light",
+  "pose": "holds a glowing light bulb in one raised mitten"
+ },
+ {
+  "id": "hold_clock",
+  "pose": "holds a round alarm clock and looks worried"
+ },
+ {
+  "id": "hold_heart",
+  "pose": "holds a red felt heart in front of its body"
+ },
+ {
+  "id": "hold_sign",
+  "pose": "holds up a blank white board with both mittens"
+ },
+ {
+  "id": "chef",
+  "pose": "wears a white chef hat and holds a small frying pan"
+ },
+ {
+  "id": "gardener",
+  "pose": "holds a small green watering can, tilting it"
+ },
+ {
+  "id": "builder",
+  "pose": "wears a yellow hard hat and holds a small hammer"
+ },
+ {
+  "id": "scarf_cold",
+  "pose": "shivers with cold, hugging itself"
+ },
+ {
+  "id": "hot",
+  "pose": "hot and tired, fanning itself with one mitten, sweat drops on the forehead"
+ },
+ {
+  "id": "wet",
+  "pose": "dripping wet, shaking off water, eyes squeezed shut"
+ },
+ {
+  "id": "clap",
+  "pose": "claps both mittens together happily"
+ },
+ {
+  "id": "cheer",
+  "pose": "cheers with both fists up, mouth open"
+ },
+ {
+  "id": "dance",
+  "pose": "dances on one leg, arms swinging, happy"
+ },
+ {
+  "id": "bow",
+  "pose": "bows politely forward, eyes closed"
+ },
+ {
+  "id": "salute",
+  "pose": "salutes with one mitten at its forehead"
+ },
+ {
+  "id": "shrug",
+  "pose": "shrugs with both mittens open to the sides, puzzled"
+ },
+ {
+  "id": "stop",
+  "pose": "holds one mitten flat toward the viewer to say stop, serious"
+ },
+ {
+  "id": "no",
+  "pose": "makes an X with both arms in front of its body, frowning"
+ },
+ {
+  "id": "ok",
+  "pose": "both arms making a big circle above its head, smiling"
+ },
+ {
+  "id": "call",
+  "pose": "calls out loudly with both mittens around its mouth"
+ },
+ {
+  "id": "listen",
+  "pose": "listens with one mitten behind its side, eyes to the side"
+ },
+ {
+  "id": "whisper",
+  "pose": "leans to the right and whispers behind one mitten"
+ },
+ {
+  "id": "look_up",
+  "pose": "looks up in wonder, head tilted back, mouth open"
+ },
+ {
+  "id": "look_down",
+  "pose": "looks down at something by its boots, curious"
+ },
+ {
+  "id": "look_back",
+  "pose": "seen from behind, looks back over its side at the viewer"
+ },
+ {
+  "id": "back",
+  "pose": "seen straight from behind, standing, backpack visible"
+ },
+ {
+  "id": "side_right",
+  "pose": "stands calmly in side view facing right"
+ },
+ {
+  "id": "side_left",
+  "pose": "stands calmly in side view facing left"
+ },
+ {
+  "id": "backpack_open",
+  "pose": "has taken the backpack off and looks into it"
+ },
+ {
+  "id": "backpack_show",
+  "pose": "pulls a rolled map out of its backpack"
+ },
+ {
+  "id": "walk_front",
+  "pose": "walks straight toward the viewer, one boot forward"
+ },
+ {
+  "id": "walk_away",
+  "pose": "walks away from the viewer, seen from behind, waving"
+ },
+ {
+  "id": "fall",
+  "pose": "trips and falls forward, arms out, startled"
+ },
+ {
+  "id": "dizzy",
+  "pose": "dizzy, eyes spinning, swaying on its boots"
+ },
+ {
+  "id": "proud",
+  "pose": "stands proud, mittens on its hips, chin up, eyes closed smiling"
+ },
+ {
+  "id": "love",
+  "pose": "in love, mittens on its cheeks, rosy cheeks, happy eyes"
+ },
+ {
+  "id": "scared",
+  "pose": "scared, trembling, mittens in front of its mouth"
+ },
+ {
+  "id": "bored",
+  "pose": "bored, half closed eyes, leaning on one mitten"
+ },
+ {
+  "id": "smell",
+  "pose": "smells something delicious, eyes closed, leaning forward"
+ },
+ {
+  "id": "eat",
+  "pose": "eats a slice of bread happily, full cheeks"
+ },
+ {
+  "id": "drink",
+  "pose": "drinks from a small steel cup"
+ },
+ {
+  "id": "taste_bad",
+  "pose": "tasted something awful, tongue out, eyes squeezed"
+ },
+ {
+  "id": "kick",
+  "pose": "kicks a small ball to the right"
+ },
+ {
+  "id": "throw",
+  "pose": "throws something forward with one arm, dynamic"
+ },
+ {
+  "id": "catch",
+  "pose": "catches with both arms stretched up, eyes up"
+ },
+ {
+  "id": "balance",
+  "pose": "balances on one leg with arms spread, nervous"
+ },
+ {
+  "id": "fly",
+  "pose": "flies through the air like a hero to the right, one arm forward"
+ },
+ {
+  "id": "slide",
+  "pose": "slides sideways on both boots, arms out, laughing"
+ },
+ {
+  "id": "swim",
+  "pose": "swims to the right on its belly, arms stroking"
+ },
+ {
+  "id": "meditate",
+  "pose": "meditates cross-legged, eyes closed, calm"
+ },
+ {
+  "id": "write",
+  "pose": "writes in a small notebook with a pencil"
+ },
+ {
+  "id": "read",
+  "pose": "reads an open book, amazed"
+ },
+ {
+  "id": "measure",
+  "pose": "measures with a yellow tape measure stretched between its mittens"
+ },
+ {
+  "id": "compare",
+  "pose": "holds both mittens out flat like scales, one higher than the other"
+ },
+ {
+  "id": "count_one",
+  "pose": "holds up one mitten with a single thumb, teaching"
+ },
+ {
+  "id": "present",
+  "pose": "presents something at its side with both open mittens, like a showman"
+ },
+ {
+  "id": "invite",
+  "pose": "invites the viewer to come closer, waving one mitten toward itself"
+ },
+ {
+  "id": "goodbye",
+  "pose": "waves goodbye with both arms, happy eyes"
+ },
+ {
+  "id": "hug",
+  "pose": "opens both arms wide for a hug"
+ },
+ {
+  "id": "relax",
+  "pose": "leans back against something invisible, arms crossed, smiling"
+ },
+ {
+  "id": "wink",
+  "pose": "stands with one hand on its hip and winks"
+ },
+ {
+  "id": "tada",
+  "pose": "arms spread wide to the sides, one boot forward, triumphant"
+ },
+ {
+  "id": "recycle",
+  "pose": "holds an empty glass jar and smiles"
+ },
+ {
+  "id": "plant",
+  "pose": "holds a small green seedling in a clay pot"
+ },
+ {
+  "id": "climb_right",
+  "pose": "profile FACING RIGHT, backpack at left, climbing a step"
+ },
+ {
+  "id": "jump_left",
+  "pose": "profile FACING LEFT, backpack at right, leaping forward"
+ },
+ {
+  "id": "sit_left",
+  "pose": "profile FACING LEFT, backpack at right, sitting"
+ }
+]

@@ -1,0 +1,42 @@
+# Bi mat: khong bao gio dua len git
+.env
+.env.*
+!.env.example
+.telegram/
+*.session
+*.session-journal
+
+# May tu tao ra
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.next/
+*.tsbuildinfo
+*.log
+/backend/dynamic_plugins/director_events.json
+
+# Tap phim: chi giu kich ban, tips.json, anh mau va cong cu .py.
+# Anh khung dau, clip, giong, ban xuat qua nang, chep rieng.
+/workspace_projects/*
+!/workspace_projects/*/
+/workspace_projects/*/*
+!/workspace_projects/*/*.md
+!/workspace_projects/*/tips.json
+!/workspace_projects/*/tham_chieu.json
+!/workspace_projects/*/mau/
+!/workspace_projects/*/mau_nguoi/
+!/workspace_projects/*/cong_cu/
+/workspace_projects/*/cong_cu/*
+!/workspace_projects/*/cong_cu/*.py
+
+# Do dung chung ca kenh
+!/workspace_projects/_mascot/**
+!/workspace_projects/_music/**
+!/workspace_projects/_voice/**
+!/workspace_projects/_kenh/**
+/workspace_projects/_mascot/_flow_upload_jpg/
+# Mau giong chua ro giay phep
+/workspace_projects/_voice/jenny.wav

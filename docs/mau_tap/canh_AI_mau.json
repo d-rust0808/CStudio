@@ -1,0 +1,54 @@
+{
+  "title": "Thử trộn phim thật và AI",
+  "country": "Nhật Bản",
+  "voice": "chatterbox:default",
+  "cast": [
+    "_mascot/A_globe.png"
+  ],
+  "frame_end": " A frame from a handmade stop-motion puppet film: a real miniature set built of wood, painted card, felt and wire, shot with a macro lens, shallow depth of field, soft warm practical light, dust in the air, visible handmade texture, muted colours, nothing glossy, not computer graphics. No people. Exactly one globe, its design as in picture 1: two brown eyes, yellow scarf, brown backpack, white mittens, yellow boots. No writing, letters, numbers or logos anywhere. 16:9.",
+  "prompt_end": " Picture 1 is the first frame, picture 2 the globe character: keep its design and size identical. Handmade stop-motion puppet film, lively acting, weight and real physics, small steps, blinking eyes. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. No people. Its mouth stays closed. No music, no text, no writing.",
+  "tips": [
+    {
+      "id": "ai_chao",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. A miniature street of old Japanese wooden houses at early morning. A small green and cream 1940s tram stands still at a stop, its folding door open. The globe stands safely on the tram's wide step inside the doorway, holding the pole with one mitten, seen from the front, looking at the camera.",
+      "prompt": "The tram stands still the whole time. 0-3s the globe leans out of the doorway, sees the camera and its eyes widen happily. 3-6s it hops down onto the pavement and straightens its yellow scarf. 6-11s it walks up close to the camera and waves with its whole arm. 11-15s it turns and beckons us to come along. The camera moves back slowly in front of it."
+    },
+    {
+      "id": "ai_lai",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. Inside the driver's cab of a parked miniature 1940s Japanese tram: worn wood and a big round brass hand wheel on a tall brass stand. Through the windows only blurred old wooden houses with grey tiled roofs, an empty street, nobody outside, no toys. The globe is far too short: it stands on tiptoe on a small wooden crate and reaches up to the brass wheel with both mittens. Seen from the side.",
+      "prompt": "The tram is parked and does not move. 0-5s the globe pulls at the big brass wheel with both mittens, the wheel does not move, it wobbles on tiptoe. 5-9s it hangs on the wheel with its whole weight, its boots kicking in the air, the wheel turns a little. 9-15s it slides back onto the crate, pushes its scarf up and looks at the camera, out of breath. Slow push in."
+    },
+    {
+      "id": "ai_banh",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. A miniature street food stall at dusk made of old planks and cloth, one paper lantern without writing. On a black iron griddle lies a thin round pancake piled with shredded cabbage, noodles beside it, an egg in its shell, real steam. The globe stands behind the griddle on a crate, holding two small flat metal spatulas.",
+      "prompt": "0-5s the globe slides both spatulas under the round pancake with cabbage, counts to itself and holds its breath. 5-8s it flips the pancake over; it lands with a puff of steam. 8-12s it presses it flat, sniffs the steam and closes its eyes with pleasure. 12-15s it looks proudly at the camera. The camera is close and low, at the height of the griddle."
+    },
+    {
+      "id": "ai_bong",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. A miniature baseball field of felt grass and brown sand at golden hour, a low wooden fence and empty wooden stands behind. The globe stands at home plate, holding a wooden bat over its shoulder that is much too big for it, seen from the front, very determined.",
+      "prompt": "0-4s the globe grips the oversized wooden bat and wiggles its boots into the sand. 4-7s a small white ball flies in, the globe swings with all its strength and misses. 7-11s the swing spins it round twice, it staggers and sits down in a cloud of dust. 11-15s it blinks, pats the dust off its scarf and gets up again with the bat. Fixed low camera."
+    },
+    {
+      "id": "ai_thung",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. Evening outside the plain wooden gate of a miniature ballpark. In the foreground stands a round wooden sake barrel, open at the top, as tall as the globe, bound with straw rope, a few plain copper coins on its rim. The globe stands beside it and holds one single copper coin in its mitten, looking at it.",
+      "prompt": "0-4s the globe looks at its one copper coin, hesitates and hugs it. 4-8s it takes a breath, stands on tiptoe and drops the coin into the open barrel. 8-11s it leans over the rim and listens to the coin fall. 11-15s it turns its empty mitten over, then nods, content. Warm light from the gate. The camera pushes in slowly."
+    },
+    {
+      "id": "ai_co",
+      "narration": "x",
+      "narration_vi": "x",
+      "frame": "Picture 1 is the globe character. Wide view of completely empty miniature wooden stands of a ballpark under a grey sky, light rain. All alone in the middle of the rows sits the small globe, with a plain red felt pennant on a stick in one mitten, rain drops on its felt.",
+      "prompt": "0-5s the globe sits alone in the empty wooden stands in light rain and slowly waves its plain red pennant. 5-9s it looks left, then right: nobody else is there. 9-15s it shrugs, jumps up on its seat and waves the pennant with all its strength, cheering with its whole body. The camera pushes in slowly from far away."
+    }
+  ]
+}

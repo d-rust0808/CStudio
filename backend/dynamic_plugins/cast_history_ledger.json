@@ -1,0 +1,91 @@
+{
+  "t": {
+    "episode_seed": 23923020802446,
+    "cast_size": 6,
+    "characters": {
+      "julian_mercer": {
+        "name": "Julian Mercer",
+        "age_appearance": "62-year-old South-Asian American (South-Asian Indian-American heritage with warm bronze-umber complexion and crisp natural skin pores), male quiet undercover billionaire founder of Mercer Hospitality Group, thinning silver-grey hair combed neatly to the side with a fuller trimmed silver-grey walrus mustache and clean-shaven chin, wearing classic thin round tortoiseshell eyeglasses",
+        "facial_structure": "grounded oval forehead with sharp jawline, warm almond eyes, straight nasal bridge, balanced natural lips, defined chin, non-celebrity facial structure, authentic unretouched natural skin pores",
+        "locked_wardrobe": "rain-damped faded olive-brown canvas work coat worn over a charcoal flannel button-down shirt and dark work trousers",
+        "voice": "Google Flow native voice Alnilam (Male, calm authoritative baritone, mid-low pitch)"
+      },
+      "clara_vance": {
+        "name": "Waitress Clara",
+        "age_appearance": "31-year-old Midwestern American (Midwestern Caucasian Euro-American heritage with balanced fair-tan complexion and crisp everyday facial planes), female honest single-mother waitress working double shifts, chic French chignon updo with delicate face-framing tendrils around sculpted cheekbones, pulled back and pinned neatly in a sleek bun with bare neck/shoulders (strictly NEVER worn loose or hanging down), natural expressive bare eyes with zero glasses or eyewear",
+        "facial_structure": "classic balanced oval face with gentle cheekbone lift, refined delicate chin, expressive eyes under neat arched brows, straight proportioned nose, soft natural smile contours, non-celebrity facial structure, authentic unretouched natural skin pores",
+        "locked_wardrobe": "pale-blue short-sleeve restaurant server dress with a crisp white waist apron and small silver name pin",
+        "voice": "Google Flow native voice Erinome (Female, clear poised empathetic professional tone, mid pitch)"
+      },
+      "marcus_sterling": {
+        "name": "Manager Marcus",
+        "age_appearance": "47-year-old Anglo-American (classic American Northern-European heritage with fair warm-undertone weathered craftsman complexion and visible natural skin grain), male arrogant corrupt restaurant general manager skimming supplier invoices, distinguished salt-and-pepper dark hair with silver temples swept back neatly, closely trimmed sharp boxed beard, clear natural bare eyes with zero glasses or eyewear",
+        "facial_structure": "chiselled angular jawline with high sculpted malar cheekbones, deep-set intense eyes under level brows, straight classical nasal bridge, defined square chin, non-celebrity facial proportions, authentic unretouched natural skin pores",
+        "locked_wardrobe": "tailored midnight-navy three-piece executive suit with a crimson silk tie and silver pocket square",
+        "voice": "Google Flow native voice Fenrir (Male, sharp commanding baritone, mid pitch)"
+      },
+      "chef_mateo": {
+        "name": "Chef Mateo",
+        "age_appearance": "39-year-old Hispanic-American (Mexican-American and Hispanic heritage with warm sun-toned olive-bronze complexion and authentic dermal texture), male conflicted veteran sous-chef pressured by management, sleek tailored raven-black hair with tapered temples, 100% clean-shaven razor-sharp jawline (zero beard, zero mustache), authentic bare eyes without spectacles or eyewear",
+        "facial_structure": "oval mesocephalic facial structure with sturdy zygomatic cheekbones, prominent straight nasal bridge, firm lips, sculpted rounded chin, subtle mature creases, non-celebrity facial features, authentic unretouched natural skin pores",
+        "locked_wardrobe": "double-breasted white cotton chef coat with rolled sleeves and a charcoal kitchen apron",
+        "voice": "Google Flow native voice Charon (Male, earnest observant baritone, lower pitch)"
+      },
+      "vanessa_cole": {
+        "name": "Hostess Vanessa",
+        "age_appearance": "26-year-old Black American (African-American heritage with warm deep-mahogany unretouched skin texture and natural dermal pores), female judgmental front-desk maitre d' hostess, glossy waist-length jet-black waves cascading softly over shoulders with delicate face-framing tendrils, worn loose and flowing down over shoulders (strictly NEVER tied up in a bun, chignon, or ponytail), open expressive bare eyes with no glasses",
+        "facial_structure": "striking diamond face shape with high sculpted cheekbones, delicate feminine jawline, deep expressive doe eyes under gracefully arched brows, refined subtly upturned nose, soft full lip contour, non-celebrity proportions, authentic unretouched natural skin pores",
+        "locked_wardrobe": "sleek black tailored hostess blazer over a satin blouse",
+        "voice": "Google Flow native voice Aoede (Female, warm heartfelt grounded conversational tone, mid pitch)"
+      },
+      "david_thorne": {
+        "name": "Auditor David",
+        "age_appearance": "53-year-old Italian-American (Mediterranean Italian-American heritage with weathered warm-olive complexion and expressive dark features), male Mercer Group Head of Forensic Audit and Corporate Security, thick salt-and-pepper hair parted neatly on the side, closely trimmed dignified salt-and-pepper beard and mustache, wearing subtle thin titanium reading spectacles",
+        "facial_structure": "oval mesocephalic skull with high sculpted cheekbones, magnetic deep-set eyes under thick structured brows, straight nasal bridge, clean-cut square chin, non-celebrity features, authentic unretouched natural skin pores",
+        "locked_wardrobe": "structured charcoal wool overcoat over a crisp white dress shirt and slate-grey tie",
+        "voice": "Google Flow native voice Algenib (Male, resonant gravelly baritone, low pitch)"
+      }
+    }
+  },
+  "Tap_01_The_Letter_Behind_the_Clock": {
+    "episode_seed": 219241888270853,
+    "cast_size": 5,
+    "characters": {
+      "anna_mercer": {
+        "name": "Anna Mercer",
+        "age_appearance": "34-year-old Anglo-American (classic American Northern-European heritage with fair warm-undertone weathered craftsman complexion and visible natural skin grain), female Estranged Younger Sister (Sole Female Lead), voluminous wavy chestnut-auburn hair in a glamorous soft Hollywood wave, worn loose and flowing down over shoulders (strictly NEVER tied up in a bun, chignon, or ponytail), natural expressive bare eyes with zero glasses or eyewear",
+        "facial_structure": "sculpted heart-shaped face with high malar cheekbones, graceful V-tapered jawline, expressive luminous almond eyes, delicate straight nasal bridge, full natural Cupid's-bow lips, non-celebrity facial proportions, authentic unretouched natural skin pores",
+        "locked_wardrobe": "Form-fitting deep burgundy belted wool trench coat worn open over a tailored ivory silk blouse, slim charcoal trousers, delicate heirloom gold locket at her collarbone, dark chestnut hair tucked behind one ear",
+        "voice": "Google Flow native voice Erinome (Female, clear poised empathetic professional tone, mid pitch)"
+      },
+      "daniel_mercer": {
+        "name": "Daniel Mercer",
+        "age_appearance": "45-year-old Hispanic-American (Mexican-American and Hispanic heritage with warm sun-toned olive-bronze complexion and authentic dermal texture), male Burdened Older Brother (Sole Male Lead), tailored dark-espresso hair with a mature executive side part, neatly sculpted short dark beard and mustache, clear natural bare eyes with zero glasses or eyewear",
+        "facial_structure": "oval mesocephalic facial structure with sturdy zygomatic cheekbones, prominent straight nasal bridge, firm lips, sculpted rounded chin, subtle mature creases, non-celebrity facial features, authentic unretouched natural skin pores",
+        "locked_wardrobe": "Weathered charcoal wool overcoat unbuttoned over a slate-blue Oxford dress shirt with sleeves rolled to the forearms, loosened navy silk tie, brushed-steel wristwatch, dark trousers",
+        "voice": "Google Flow native voice Alnilam (Male, calm authoritative baritone, mid-low pitch)"
+      },
+      "eleanor_mercer": {
+        "name": "Eleanor Mercer",
+        "age_appearance": "69-year-old Black American (African-American heritage with warm deep-mahogany unretouched skin texture and natural dermal pores), female Late Mother (Off-Screen Estate & Framed Portrait Presence Only), graceful shoulder-grazing silver-white waves framing the jawline, worn loose and flowing down over shoulders (strictly NEVER tied up in a bun, chignon, or ponytail), authentic bare eyes without spectacles or eyewear",
+        "facial_structure": "striking diamond face shape with high sculpted cheekbones, delicate feminine jawline, deep expressive doe eyes under gracefully arched brows, refined subtly upturned nose, soft full lip contour, non-celebrity proportions, authentic unretouched natural skin pores",
+        "locked_wardrobe": "Emerald cashmere cardigan layered over a cream pearl-buttoned silk blouse, vintage pearl stud earrings, fine gold-rimmed spectacles",
+        "voice": "Google Flow native voice Aoede (Female, warm heartfelt grounded conversational tone, mid pitch)"
+      },
+      "victoria_vane": {
+        "name": "Victoria Vane",
+        "age_appearance": "38-year-old Italian-American (Mediterranean Italian-American heritage with weathered warm-olive complexion and expressive dark features), female Luxury Cash-Buyer Broker (Off-Screen Only — Named on Sale Contract), chic French chignon updo with delicate face-framing tendrils around sculpted cheekbones, pulled back and pinned neatly in a sleek bun with bare neck/shoulders (strictly NEVER worn loose or hanging down), open expressive bare eyes with no glasses",
+        "facial_structure": "soft oval-heart facial bone structure with warm sculpted cheeks, slender graceful jawline, bright expressive double-lid eyes, straight refined nasal bridge, balanced full lips, non-celebrity features, authentic unretouched natural skin pores",
+        "locked_wardrobe": "Form-fitting crimson off-the-shoulder silk cocktail dress beneath a tailored black cashmere blazer, diamond drop earrings, glossy red lips, sleek dark chignon",
+        "voice": "Google Flow native voice Kore (Female, composed sharp executive clarity, mid pitch)"
+      },
+      "marcus_hale": {
+        "name": "Marcus Hale",
+        "age_appearance": "52-year-old Celtic-American (Irish-Scottish American heritage with fair ruddy-freckled complexion and unretouched natural skin pores), male Senior Hospital Physician (Off-Screen Only — Named on Medical Bills), wavy dark-chestnut hair with subtle silver temples parted on the left, neatly trimmed short dark-brown boxed beard and mustache, wearing subtle thin titanium reading spectacles",
+        "facial_structure": "brachycephalic broad square jaw with natural mature contours, broad cheekbones, hooded expressive eyelids, straight broad nasal bridge, deep nasolabial character lines, non-celebrity proportions, authentic unretouched natural skin pores",
+        "locked_wardrobe": "Midnight-navy bespoke tailored three-piece suit over a crisp white spread-collar shirt, silver silk tie, rectangular titanium eyeglasses",
+        "voice": "Google Flow native voice Fenrir (Male, sharp commanding baritone, mid pitch)"
+      }
+    }
+  }
+}

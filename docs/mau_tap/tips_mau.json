@@ -1,0 +1,620 @@
+{
+ "title": "The Rice That Was Killing Japan's Sailors",
+ "country": "Japan",
+ "topic": "1. Bí ẩn bát cơm trắng",
+ "voice": "chatterbox:default",
+ "emotion": 0.5,
+ "pace": 1.5,
+ "clip_sound": false,
+ "cast": [
+  "_mascot/A_globe.png",
+  "_mascot/chu_nha/nhat_ban.png"
+ ],
+ "spelling": {
+  "Takaki": "Tah-kah-kee",
+  "Edo": "Eh-doh"
+ },
+ "sources": [
+  "https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/",
+  "https://en.wikipedia.org/wiki/Takaki_Kanehiro",
+  "https://atlasobscura.com/articles/rice-disease-mystery-edo-tokyo-navy-beriberi",
+  "https://www.nobelprize.org/prizes/medicine/1929/eijkman/facts/",
+  "https://www.jpo.go.jp/e/introduction/rekishi/10hatsumeika/umetaro_suzuki.html",
+  "https://www.fao.org/4/t0567e/T0567E08.htm",
+  "https://ods.od.nih.gov/factsheets/thiamin-HealthProfessional",
+  "https://www.wikipedia.org/wiki/Parboiled_rice",
+  "https://www.gov-online.go.jp/hlj/en/april_2026/april_2026-03.html",
+  "https://atlasobscura.com/articles/japanese-curry-history"
+ ],
+ "tips": [
+  {
+   "id": "hook",
+   "gain": "Giật mình: món mình ăn hằng ngày",
+   "narration": "These sailors ate rice every day. And it was slowly killing them. No poison. Nothing rotten. Just plain white rice. The same rice that might be in your kitchen right now.",
+   "narration_vi": "Những thủy thủ này ngày nào cũng ăn cơm. Và chính nó đang giết họ từng chút một. Cơm không có độc. Cũng không thiu. Chỉ là cơm trắng bình thường. Thứ cơm có khi đang nằm trong bếp nhà bạn.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: below deck of a wooden Japanese navy training ship in 1882, dim lantern light, completely bare plank walls, no windows, no pictures, no papers: four young Japanese sailors in plain dark-blue wool 1880s sailor uniforms sit at a long narrow wooden table, each with a big bowl of plain white rice and chopsticks, nothing else to eat. The nearest sailor is pale and exhausted, his bowl in front of him. At the far end the small globe stands on top of the table, whole body visible, its short brown felt legs in small white socks, no clothes except its yellow scarf and backpack, and looks at the nearest bowl of rice, worried. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-6s the sailors eat white rice slowly with chopsticks, the lantern swings with the sea. 6-11s the nearest pale sailor stops, puts his chopsticks down and rubs his weak leg. 11-15s the globe looks from him to the bowl of white rice. The camera pushes slowly towards the bowl. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "hook",
+     0,
+     2.6
+    ],
+    [
+     "hook",
+     2.6,
+     5,
+     1.8,
+     0.1,
+     0.3
+    ],
+    [
+     "hook",
+     5.5,
+     8,
+     1.5,
+     0.3,
+     0.6
+    ],
+    [
+     "hook",
+     8.5,
+     11.2
+    ],
+    [
+     "hook",
+     12.3,
+     14.8,
+     1.2,
+     0.5,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "hello",
+   "gain": "Biết mình đang đi với ai và vì sao nên ở lại",
+   "narration": "Hi! I'm the little globe with the big backpack. I travel the world one door at a time, to learn what each home knows and the rest of us forgot. Today, I'm knocking in Japan. Stay to the end. It may change your dinner tonight.",
+   "narration_vi": "Chào bạn! Mình là quả địa cầu nhỏ đeo ba lô to. Mình đi khắp thế giới, gõ từng cánh cửa, để học điều mà mỗi ngôi nhà biết còn chúng ta đã quên. Hôm nay, mình gõ cửa nước Nhật. Ở lại tới cuối nhé, biết đâu bữa tối nay của bạn sẽ khác.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Picture 2 is the real Japanese woman. Film frame: early morning in front of an old Japanese wooden house, stone path, sliding wooden lattice door still closed, moss, a small pine. The globe with yellow boots and brown backpack stands before the door, seen from the side, one mitten raised to knock. The woman is not visible yet. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-4s the globe knocks on the wooden door three times, steps back and straightens its yellow scarf. 4-9s the door slides sideways, the woman stands there in her apron and smiles. 9-15s the globe waves with its mitten, she bows a little and shows the way in with an open hand. The camera stays low, at the globe's height. Picture 1 is the first frame, picture 2 the globe character, picture 3 the woman: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "shots": [
+    [
+     "hello",
+     0,
+     2.2
+    ],
+    [
+     "hello",
+     4,
+     7
+    ],
+    [
+     "india",
+     9,
+     11.2
+    ],
+    [
+     "hens",
+     13,
+     15
+    ],
+    [
+     "curry",
+     10,
+     12,
+     1.4,
+     0.5,
+     0.6
+    ],
+    [
+     "hello",
+     9.5,
+     12
+    ],
+    [
+     "hello",
+     12,
+     15,
+     1.5,
+     0.45,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "samurai",
+   "gain": "Một bí ẩn: vì sao về quê lại khỏi?",
+   "narration": "Imagine a young samurai, new in old Tokyo. Back home he ate rough brown grains. Here, the rice is white, soft, beautiful. He feels rich. Then his feet go numb. His legs swell. The doctor says: go home. And at home, he gets better.",
+   "narration_vi": "Hãy tưởng tượng một samurai trẻ vừa lên Tokyo ngày xưa. Ở quê, anh ăn gạo lứt với ngũ cốc thô. Ở đây, cơm trắng, mềm, đẹp mắt. Anh thấy mình giàu sang. Rồi bàn chân tê dại. Chân phù lên. Thầy thuốc bảo: về quê đi. Và về tới quê, anh khỏe lại.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: a small plain tatami room in Edo, Japan, 1700s, daylight through paper sliding doors: one young samurai about 20 with a topknot, simple grey cotton kimono and hakama, no sword and no weapon anywhere, kneels before a low wooden meal tray with a bowl heaped with shining white rice and holds chopsticks, delighted. The globe, without boots, in small white socks, sits on the mat beside the tray. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-5s the young samurai eats the white rice with chopsticks and closes his eyes with pleasure. 5-10s he stops, puts the bowl down, stretches one leg in its white tabi sock and touches the numb foot, puzzled. 10-15s he presses his swollen shin with his thumb, worried; the globe leans in and looks at the foot. Slow push in. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "blame",
+     0,
+     2.1,
+     1.5,
+     0,
+     0.2
+    ],
+    [
+     "coat",
+     0.5,
+     3,
+     1.9,
+     0.15,
+     0.9
+    ],
+    [
+     "samurai",
+     0,
+     3
+    ],
+    [
+     "samurai",
+     3,
+     5.3,
+     1.7,
+     0.35,
+     0.5
+    ],
+    [
+     "samurai",
+     8,
+     10.5,
+     1.9,
+     0.15,
+     0.9
+    ],
+    [
+     "samurai",
+     10.5,
+     12.5,
+     1.7,
+     0.1,
+     0.2
+    ],
+    [
+     "samurai",
+     12.5,
+     15,
+     1.8,
+     0.2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "blame",
+   "gain": "Thấy người ta dễ đổ lỗi sai chỗ thế nào",
+   "narration": "So people blamed the city. Its water. Its soil. They named it after the city: the Edo sickness. And all along, the answer was sitting there, at every meal.",
+   "narration_vi": "Thế là người ta đổ lỗi cho thành phố. Tại nước. Tại đất. Họ lấy luôn tên thành phố đặt cho nó: bệnh Edo. Còn câu trả lời thì vẫn nằm ngay đó, trong từng bữa ăn.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: a dirt street in old Edo, Japan, 1700s, wooden houses, overcast morning: a wooden well with a rope and bucket; three townspeople in simple faded cotton kimono and straw sandals, hair in period style, lean over the well and look into the bucket of water with suspicion. In front, on a wooden bench, a bowl of white rice nobody notices. The globe in yellow boots stands on the bench beside the bowl. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-6s a man pulls up the bucket, the three look into the water, one sniffs it and shakes his head. 6-10s the second man crumbles a little soil in his fingers and frowns. 10-15s behind their backs the globe looks at the bowl of white rice next to it, then points at it with its mitten; nobody notices. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "blame",
+     2.1,
+     4.6
+    ],
+    [
+     "blame",
+     4.6,
+     7,
+     1.7,
+     0.3,
+     0.3
+    ],
+    [
+     "blame",
+     7.5,
+     10,
+     1.9,
+     0.5,
+     0.9
+    ],
+    [
+     "blame",
+     11,
+     13
+    ],
+    [
+     "blame",
+     13,
+     15,
+     1.6,
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "doctor",
+   "gain": "Cách tìm ra thủ phạm: hỏi xem cái gì khác nhau",
+   "narration": "Then a navy doctor, Takaki, noticed something odd. Sailors kept falling sick. Officers hardly ever did. They shared the same navy, and the same sea. So what didn't they share? Their dinner.",
+   "narration_vi": "Rồi một bác sĩ hải quân tên Takaki để ý thấy một điều lạ. Lính thủy cứ lần lượt đổ bệnh. Sĩ quan thì hiếm khi. Họ chung một hải quân, chung một biển. Vậy họ không chung cái gì? Bữa tối.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: officers' cabin on a Japanese navy ship in the 1880s, lamp and grey sea light from one round porthole, completely bare dark plank walls, no pictures, no papers, no scrolls: one Japanese navy doctor about 33, short black hair, neat moustache, plain dark 1880s navy frock coat, stands at a wooden table and compares two meals: on the left only a bowl of white rice; on the right a plate of meat, vegetables, bread and a little rice. The globe, without boots, in small white socks, stands on a stool at the side of the table, its head above the table edge. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-5s the doctor looks at the bowl of plain white rice and turns it slowly with his hand. 5-10s he looks at the full plate on the right, then back again, thinking. 10-15s he suddenly understands, straightens up and puts one finger on the rim of the rice bowl; the globe looks up at him. The camera moves slowly from the left meal to the right one. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "doctor",
+     0,
+     2.5
+    ],
+    [
+     "hook",
+     6,
+     8.5,
+     1.7,
+     0.05,
+     0.1
+    ],
+    [
+     "doctor",
+     3,
+     5.5,
+     1.9,
+     0.25,
+     0.2
+    ],
+    [
+     "doctor",
+     6,
+     7.8,
+     2.2,
+     1,
+     0.1
+    ],
+    [
+     "doctor",
+     8,
+     10.5,
+     1.9,
+     0.35,
+     0.85
+    ],
+    [
+     "doctor",
+     11,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "ship",
+   "gain": "Hồi hộp, rồi thấy bữa ăn cứu cả con tàu",
+   "narration": "So he made a bet. One ship had just come home with twenty-five men dead. He sent another on the same long voyage, with barley, meat and vegetables. Then he waited, for nine months. The ship came back. This time, the sickness had killed no one.",
+   "narration_vi": "Thế là ông đánh cược. Một con tàu vừa trở về, hai mươi lăm người đã chết. Ông cho con tàu khác đi lại chuyến dài ấy, nhưng mang theo lúa mạch, thịt và rau. Rồi ông chờ, suốt chín tháng. Con tàu trở về. Lần này, căn bệnh không giết một ai.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: deck of a three-masted wooden Japanese navy ship of the 1880s at sea, sunrise, wet planks, ropes, furled sails: three healthy Japanese sailors in dark-blue 1880s uniforms around open sacks of pale barley grain and wooden crates of carrots, onions and white radish. The globe in yellow boots stands on a crate and holds up a carrot. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-5s one sailor scoops barley from the sack and lets it run through his fingers. 5-10s another lifts a crate of vegetables onto his shoulder and walks strongly across the deck; the globe hugs its carrot. 10-15s the sailors look towards the sunrise on the horizon, the wind moves the ropes, waves roll by. The camera slowly rises to show the sea. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "doctor",
+     13,
+     15,
+     1.5,
+     0.3,
+     0.2
+    ],
+    [
+     "hook",
+     9,
+     11.3,
+     1.4,
+     0.1,
+     0.2
+    ],
+    [
+     "ship",
+     0,
+     2.6
+    ],
+    [
+     "ship",
+     2.6,
+     5,
+     1.9,
+     0.85,
+     0.7
+    ],
+    [
+     "ship",
+     5,
+     7.5
+    ],
+    [
+     "ship",
+     7.5,
+     9.5,
+     1.6,
+     0.5,
+     0.9
+    ],
+    [
+     "ship",
+     9.5,
+     11.4
+    ],
+    [
+     "ship",
+     13.2,
+     15
+    ]
+   ]
+  },
+  {
+   "id": "hens",
+   "gain": "Một khám phá lớn bắt đầu từ đàn gà",
+   "narration": "But why did it work? Even he got that wrong. The clue came from chickens, far away in Java. A Dutch doctor saw them stagger, just like his patients. They'd been eating white rice. Back on rough rice, they stood up again.",
+   "narration_vi": "Nhưng vì sao lại hiệu quả? Chính ông cũng đoán sai. Manh mối đến từ mấy con gà, tận đảo Java. Một bác sĩ Hà Lan thấy chúng đi loạng choạng, y như bệnh nhân của mình. Chúng ăn cơm trắng. Cho ăn lại gạo thô, chúng đứng dậy được.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: a sunny courtyard of a colonial laboratory on Java, 1890s, white walls, banana plants, packed red earth: one Dutch doctor about 35 with a brown beard, white linen suit, crouches and watches three brown hens. One hen sits weakly on the ground, its legs folded. A clay dish of brown unhusked rice stands near. The globe in yellow boots stands beside the doctor. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "Only the three hens of the first picture. 0-6s the hen on the right gets up on unsure legs, takes three slow wobbly steps, leaning to one side, and sits down tired on the red earth; the two other hens stand still, none of them eats. 6-10s the doctor slides the clay dish of brown rice to the tired hen and it pecks the grains. 10-15s this hen stands up on steady legs and walks off briskly; the doctor smiles in surprise. Low camera at the height of the hens. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "doctor",
+     8,
+     10.2,
+     1.6,
+     0.2,
+     0.1
+    ],
+    [
+     "hens",
+     0.8,
+     3.2
+    ],
+    [
+     "hens",
+     3.2,
+     5.8,
+     1.6,
+     0.7,
+     0.9
+    ],
+    [
+     "hens",
+     5.8,
+     8.2,
+     1.9,
+     0.95,
+     0.95
+    ],
+    [
+     "hens",
+     9,
+     11.8,
+     1.7,
+     0.5,
+     0.9
+    ],
+    [
+     "hens",
+     13,
+     15
+    ]
+   ]
+  },
+  {
+   "id": "coat",
+   "gain": "Hiểu ngay vì sao ăn no mà vẫn kiệt sức",
+   "narration": "Here's the secret. Every grain of rice wears a thin brown coat. We polish it off, because white looks prettier. But that coat holds most of the vitamin B1, the spark that turns food into energy. Pile on all the wood you like. No spark, no fire.",
+   "narration_vi": "Bí mật đây. Mỗi hạt gạo đều mặc một lớp áo nâu mỏng. Ta xát bỏ nó đi, vì trắng thì đẹp hơn. Nhưng lớp áo ấy giữ phần lớn vitamin B1, tia lửa biến thức ăn thành năng lượng. Bạn cứ chất bao nhiêu củi tùy thích. Không có tia lửa thì không cháy.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Picture 2 is the real Japanese woman. Film frame: extreme close view on a worn wooden kitchen table in soft window light: the 62-year-old woman's two open wrinkled palms side by side, in the left palm Japanese brown rice: short, plump, smooth oval light-tan grains, not wheat, not barley, no husks; in the right palm polished white rice grains. The globe stands behind the hands and bends forward to look at the brown grains. The woman's face is out of the picture. Indoors the globe wears no boots, only small white socks. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "Keep the bright daylight, the table and both kinds of grain exactly as in the first picture: light-tan plump rice grains left, white rice grains right. 0-7s the left palm tilts gently, the light-tan grains roll a little and catch the light. 7-15s the globe bends down and looks closely at the tan grains, then up into the camera. The hands stay where they are. Very slow push in on the grains. Picture 1 is the first frame, picture 2 the globe character, picture 3 the woman: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "shots": [
+    [
+     "coat",
+     0,
+     3
+    ],
+    [
+     "coat",
+     3,
+     5.5,
+     1.9,
+     0.2,
+     0.9
+    ],
+    [
+     "coat",
+     5.5,
+     8,
+     1.9,
+     0.8,
+     0.9
+    ],
+    [
+     "coat",
+     8,
+     10.5
+    ],
+    [
+     "coat",
+     10.5,
+     12.5,
+     1.6,
+     0.5,
+     0.3
+    ],
+    [
+     "india",
+     0,
+     2.2,
+     2.2,
+     0.92,
+     0.83
+    ],
+    [
+     "coat",
+     12.5,
+     15,
+     1.3,
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "india",
+   "gain": "Nối bát cơm Nhật với Ấn Độ và Anh",
+   "narration": "Other countries saved the spark. In India, a lot of rice is steamed inside its coat, so the vitamin soaks in.",
+   "narration_vi": "Nước khác thì giữ được tia lửa. Ở Ấn Độ, nhiều gạo được hấp khi còn nguyên lớp áo, nên vitamin ngấm vào hạt.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Film frame: a village yard in Bengal, India, morning sun: one Indian woman about 45 in a faded green cotton sari spreads steaming golden rice still in its husk over a clean clay floor with a wooden rake; behind her a big blackened pot steams on a clay stove, palm trees. The globe in yellow boots stands at the edge of the rice, steam around it. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-6s the woman pulls the wooden rake through the steaming golden rice in long calm strokes. 6-10s she takes a handful of the husked grains and shows them to the globe on her open palm. 10-15s the globe touches a grain and looks up at her happily; steam drifts across the yard. The camera moves slowly sideways along the rice. Picture 1 is the first frame, picture 2 the globe character: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "cast": [
+    "_mascot/A_globe.png"
+   ],
+   "shots": [
+    [
+     "india",
+     0,
+     2.5
+    ],
+    [
+     "india",
+     2.5,
+     5,
+     1.5,
+     0.2,
+     0.6
+    ],
+    [
+     "india",
+     6,
+     8.2,
+     1.7,
+     0.4,
+     0.5
+    ],
+    [
+     "india",
+     12.5,
+     15
+    ]
+   ]
+  },
+  {
+   "id": "curry",
+   "gain": "Nối bát cơm Nhật với Ấn Độ và Anh",
+   "narration": "And Japan's navy? It borrowed curry from the British: meat, vegetables and flour, right on top of the rice.",
+   "narration_vi": "Còn hải quân Nhật? Họ mượn món cà ri của người Anh: thịt, rau và bột mì, rưới thẳng lên cơm.",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Picture 2 is the real Japanese woman. Film frame: a Japanese home kitchen, warm evening light: on the wooden table a plate with a mound of white rice; the woman holds a ladle of thick brown Japanese curry with pieces of beef, carrot and potato above the plate; an iron pot steams beside it. The globe stands at the table's edge on a wooden stool and stares hungrily at the plate. Indoors the globe wears no boots, only small white socks. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-6s she pours the thick curry slowly beside and over the white rice, steam rises. 6-10s she puts one more piece of carrot on top with the ladle. 10-15s the globe leans over the plate, breathes in the steam and wriggles with joy; she smiles. The camera pushes in slowly to the plate. Picture 1 is the first frame, picture 2 the globe character, picture 3 the woman: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "shots": [
+    [
+     "curry",
+     0,
+     2.6
+    ],
+    [
+     "curry",
+     2.6,
+     5,
+     1.8,
+     0.45,
+     0.8
+    ],
+    [
+     "curry",
+     8.5,
+     10,
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     "curry",
+     13,
+     15
+    ]
+   ]
+  },
+  {
+   "id": "bye",
+   "gain": "Một việc làm được tối nay, và lý do để đăng ký",
+   "narration": "So tonight, keep your white rice. Just don't leave it alone. Throw in a handful of barley, or put beans or pork beside it. Next time, a taste that hid in Japan's soup, until one man gave it a name. My bag is packed. Are you coming?",
+   "narration_vi": "Vậy tối nay, bạn cứ ăn cơm trắng. Chỉ đừng để nó một mình. Thả thêm một nắm lúa mạch, hay đặt cạnh nó ít đậu, ít thịt heo. Lần tới: một vị ngon trốn trong bát canh Nhật, cho tới khi có người đặt tên cho nó. Ba lô mình xếp xong rồi. Bạn đi cùng chứ?",
+   "frame": "Picture 1 is the globe character, 25 cm tall. Picture 2 is the real Japanese woman. Film frame: an old Japanese home kitchen, evening, plain wooden wall with only wooden shelves and pots, no papers, no calendar, no pictures, no microwave: on the wooden table an open heavy pot with raw white rice under clear cold water, not cooked yet, no steam, a small wooden bowl of pale barley and a small dish of cooked soybeans. The woman stands behind the table with a handful of barley over the pot. The globe with its brown backpack stands on the table beside the pot. Indoors the globe wears no boots, only small white socks. Documentary photograph from a real film camera: natural muted colours, real skin with pores, worn used surfaces, slight grain, nothing glossy. Only the globe is a felt puppet, lit by the same light, with a contact shadow; exactly one globe. No writing anywhere. 35mm lens, 16:9.",
+   "prompt": "0-5s she lets the handful of barley fall into the rice and stirs the raw grains in the water with her fingers. 5-9s she places the dish of beans beside the pot. 9-15s the globe tightens the straps of its backpack, turns to the camera and waves goodbye, then beckons with its mitten to come along. She smiles behind it. The camera pulls back slowly. Picture 1 is the first frame, picture 2 the globe character, picture 3 the woman: keep faces, clothes, the globe's design and its 25 cm size identical. ONE single continuous shot for all 15 seconds: no cut, no dissolve, no change of place. Slightly handheld documentary camera, natural muted colours, real physics, five fingers. Nobody speaks, mouths closed. Natural sounds only. No music, no text, no writing.",
+   "pause": 0.12,
+   "shots": [
+    [
+     "bye",
+     0,
+     2.4
+    ],
+    [
+     "bye",
+     2.4,
+     4.6,
+     1.9,
+     0.35,
+     0.9
+    ],
+    [
+     "bye",
+     6,
+     8.5
+    ],
+    [
+     "curry",
+     0,
+     2.2,
+     2,
+     0.1,
+     0.95
+    ],
+    [
+     "bye",
+     8.5,
+     10.5,
+     1.6,
+     0.75,
+     0.6
+    ],
+    [
+     "bye",
+     10.5,
+     12.5
+    ],
+    [
+     "bye",
+     12.5,
+     15,
+     1.5,
+     0.6,
+     0.8
+    ]
+   ]
+  }
+ ]
+}
