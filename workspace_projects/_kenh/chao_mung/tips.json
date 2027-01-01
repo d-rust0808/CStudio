@@ -1,0 +1,301 @@
+{
+ "voice": "chatterbox:pip_thong_tha",
+ "emotion": 0.5,
+ "follow": 0.3,
+ "tempo": 1.0,
+ "pace": 1.5,
+ "clip_sound": false,
+ "cast": [
+  "_mascot/A_globe.png"
+ ],
+ "spelling": {
+  "Fukushima": "Foo-koo-shee-mah",
+  "Tamba": "Tahm-bah"
+ },
+ "rest": 0.42,
+ "music": false,
+ "prompt_end": " Horizontal 16:9 picture. Picture 1 is the first frame: keep faces, clothes, the globe's design and size identical. ONE single continuous shot: no cut, no dissolve, no change of place. The action happens one time, at a natural pace; then everyone rests in the new pose. Nothing new appears. Bright clean image, real physics, five fingers. No music, no text, no writing.",
+ "title": "Welcome to Pip Meets the World",
+ "country": "Chung",
+ "topic": "video chào mừng",
+ "tips": [
+  {
+   "id": "w1",
+   "narration": "You lock the front door. Ten minutes later, you are not sure you did. You call your mother, and nobody answers.",
+   "narration_vi": "Bạn khóa cửa. Mười phút sau, bạn không chắc mình đã khóa. Bạn gọi cho mẹ, và không ai bắt máy.",
+   "takes": [
+    {
+     "seconds": 4,
+     "on": "You lock",
+     "frame": "Bright morning at a modern oak front door, closed flush in its frame. the same woman about 40 with a straight light-brown bob, light-blue cropped jacket, white T-shirt, cream trousers, stands before it at the right, seen from the waist up, her fingers on the key that sits fully in the lock. The globe stands on the porch floor near the camera at the left, large, full figure, looking up at the lock.",
+     "prompt": "She turns the key one quarter turn and lets her hand rest on it. The door stays closed. The globe nods. The camera is locked off, same framing as picture 1.",
+     "before": "the key is fully inside the lock, the door is shut",
+     "shows": "khóa cửa rồi đi làm",
+     "refs": "cua cua2",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "Ten minutes",
+     "frame": "Sunny suburban sidewalk with young trees, modern white houses far behind. the same woman about 40 with a straight light-brown bob, light-blue cropped jacket, white T-shirt, cream trousers, a canvas bag on her shoulder, stands on the sidewalk from the knees up, facing us. The globe stands beside her near the camera, large, full figure.",
+     "prompt": "She stops, frowns, puts one hand to her chin and slowly looks back over her shoulder toward the houses, unsure. The globe looks back too. The camera is locked off, same framing as picture 1.",
+     "before": "she is alone on the sidewalk, no cars",
+     "shows": "đi rồi lại không chắc đã khóa cửa",
+     "refs": "pho cua2",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "You call",
+     "frame": "Bright New York kitchen, dark green cupboards, tall windows with the city behind. the same Black American woman about 40, curly black hair, teal sweater, blue jeans, stands at the right from the waist up, a phone at her ear, worried eyes, looking toward us. The globe is large in the near foreground at the left, seen from its yellow scarf up, looking up at her.",
+     "prompt": "Start exactly from picture 1. The woman listens to the phone, and her face slowly grows more worried; the phone stays at her ear. The blue felt globe stays at the lower left with its body cut off by the bottom edge of the picture, on the floor in front of the counter; it never climbs and never shows its boots; it looks from her to us with sad, worried eyes, mouth turned down. The camera is locked off, same framing as picture 1.",
+     "before": "the phone is at her ear",
+     "shows": "gọi cho mẹ mà lo",
+     "refs": "goi",
+     "cast": []
+    },
+    {
+     "seconds": 4,
+     "on": "nobody answers",
+     "frame": "Bright empty kitchen of an older woman, cream cupboards, garden window, nobody there. On the edge of the wooden counter at the right lies a phone, its screen lit bright green with one simple white telephone receiver drawn on it. The globe stands on the floor beside the counter near the camera, large, full figure, its eyes at the height of the counter edge, looking at the phone.",
+     "prompt": "The phone trembles a little on the counter as it rings. Nobody comes. The globe looks at the phone, then turns its head to the empty room. The camera is locked off, same framing as picture 1.",
+     "before": "the phone screen is lit, the room is empty",
+     "shows": "điện thoại reo mà không ai bắt máy",
+     "refs": "bep",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w2",
+   "narration": "Small worries like these follow people all over the world. And somewhere, someone has already found a good way to live with them.",
+   "narration_vi": "Những nỗi lo nhỏ ấy, ở đâu trên thế giới cũng có. Và ở một nơi nào đó, đã có người tìm ra cách sống hay với nó.",
+   "takes": [
+    {
+     "seconds": 6,
+     "on": "Small worries",
+     "frame": "Blue dusk on a grassy hill above a wide valley full of small towns, thousands of warm lit windows down to the horizon. The globe stands safely on the grass well back from the slope, large, full figure at the left, seen half from the side, looking out over the lights.",
+     "prompt": "More and more windows light up in the valley, one after another. The globe looks slowly along the lights from left to right. The camera is locked off, same framing as picture 1.",
+     "before": "the valley is full of lit windows",
+     "shows": "nhà nào cũng có nỗi lo giống nhau",
+     "refs": "",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 6,
+     "on": "And somewhere",
+     "frame": "Sunny morning in a small whitewashed stone village lane with flower pots. An ordinary old woman in a blue apron stands in her open doorway at the right, smiling, one hand on the door frame. The globe stands in the lane near the camera at the left, large, full figure, seen half from behind, looking up at her.",
+     "prompt": "The old woman beckons with one hand: come in. The globe turns its face to us, delighted, eyes bright. The camera is locked off, same framing as picture 1.",
+     "before": "the door is open, the woman stands inside the doorway",
+     "shows": "ở nơi xa có người biết cách, mời Pip vào",
+     "refs": "",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w3",
+   "narration": "I am Pip. I travel the world to find those good ways of living, and bring them home to you.",
+   "narration_vi": "Mình là Pip. Mình đi khắp thế giới để tìm những cách sống hay ấy, và mang về nhà cho bạn.",
+   "takes": [
+    {
+     "seconds": 4,
+     "on": "I am Pip",
+     "frame": "Portrait of the globe alone, very large in the middle of the picture, full figure from its yellow boots to the top of its head, standing on a sunny village road, soft green hills far behind, looking straight into the camera with a small closed smile.",
+     "prompt": "The globe lifts one white mitten and waves at us, then lowers it and smiles. The camera is locked off, same framing as picture 1.",
+     "before": "the globe looks straight into the camera",
+     "shows": "Pip chào người xem",
+     "refs": "pip",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 6,
+     "on": "I travel",
+     "frame": "A quiet country road between rice terraces and green mountains in clear morning light, no cars. The globe walks on the grassy side of the road at the middle of the picture, large, seen from the side, its brown backpack on its back.",
+     "prompt": "The globe walks forward with quick little steps, looking around at the mountains. The camera travels gently beside it.",
+     "before": "the brown backpack is on its back",
+     "shows": "Pip đi khắp nơi",
+     "refs": "",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "and bring",
+     "frame": "Warm sunny porch of a small white wooden house, front door open. the same Black American woman about 40, curly black hair, teal sweater, blue jeans, kneels on the porch at the right, smiling. The globe stands before her on the porch boards at the left, large, full figure, holding a small folded yellow cloth on both mittens.",
+     "prompt": "The globe holds the folded yellow cloth out to her, and she takes it with both hands and smiles. The camera is locked off, same framing as picture 1.",
+     "before": "the folded yellow cloth lies on the globe's mittens",
+     "shows": "Pip mang điều hay về tận nhà",
+     "refs": "mecon nha",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w4",
+   "narration": "In Japan, train drivers point at a signal and say out loud what they see. You can do that at your own front door.",
+   "narration_vi": "Ở Nhật, người lái tàu chỉ tay vào đèn hiệu và nói to điều mình thấy. Bạn làm được y như vậy ngay ở cửa nhà mình.",
+   "takes": [
+    {
+     "seconds": 4,
+     "on": "In Japan",
+     "frame": "Inside the driver's cab of a modern Japanese train standing at a bright station, the big front window with the track and a green signal light ahead. The same train driver in dark navy uniform, cap and white gloves sits at the controls at the right, seen from the side, his right hand resting on the desk. The globe stands on the cab floor near the camera at the left, large, seen from its scarf up, watching him.",
+     "prompt": "The driver raises his right arm, points one straight finger at the green signal ahead and says one short word. The globe looks along his finger. The train stands still. The camera is locked off, same framing as picture 1.",
+     "before": "the train stands still, the green signal is visible through the window",
+     "shows": "người lái tàu chỉ tay vào đèn hiệu",
+     "refs": "tau",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "You can do",
+     "frame": "The same modern oak front door, closed flush, in bright morning light. the same woman about 40 with a straight light-brown bob, light-blue cropped jacket, white T-shirt, cream trousers, stands on the porch at the right from the knees up, looking at the lock of the door. The globe stands beside her near the camera at the left, large, full figure, looking at the lock too.",
+     "prompt": "She points one finger at the lock and says two short words, sure of herself. The globe lifts one mitten and points at the lock too. The door stays closed. The camera is locked off, same framing as picture 1.",
+     "before": "the door is shut, no key in the lock",
+     "shows": "chỉ tay vào ổ khóa nhà mình",
+     "refs": "cua2 cua",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w5",
+   "narration": "After the accident in Fukushima, neighbors hung out a yellow flag each morning. It meant: I am all right. You can agree on a sign like that with your mother, tonight.",
+   "narration_vi": "Sau tai nạn ở Fukushima, hàng xóm treo một lá cờ vàng mỗi sáng. Nó có nghĩa: tôi vẫn ổn. Tối nay bạn cũng hẹn được với mẹ một dấu hiệu như vậy.",
+   "takes": [
+    {
+     "seconds": 4,
+     "on": "After the",
+     "frame": "Morning sun on the plain wall beside the open door of a cream-white temporary house on gravel. the same small Japanese woman about 90, white hair, purple quilted vest, sturdy grey outdoor shoes on her feet, stands before the wall from the knees up and holds a wooden stick with a plain bright yellow cloth flag; the lower end of the stick is just inside the top of a white tube fixed to the wall. The globe stands on the gravel near the camera at the left, large, full figure, looking up at the flag.",
+     "prompt": "She pushes the stick down into the tube until it stands firm, lets go, and smiles at the flag. The flag stays up. The globe smiles. The camera is locked off, same framing as picture 1.",
+     "before": "the end of the stick is already in the mouth of the white tube, she wears grey outdoor shoes",
+     "shows": "mỗi sáng treo cờ vàng",
+     "refs": "co ba day",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "It meant",
+     "frame": "Bright morning, a long row of cream-white temporary houses on gravel, brown hills behind. A plain bright yellow cloth flag on a wooden stick stands in a white tube on the wall beside the closed door of the nearest house at the right. The globe stands on the gravel at the left, large, full figure, facing us.",
+     "prompt": "The flag waves softly in the wind. The globe points up at the flag with one mitten, then lays the mitten on its chest and nods to us: all is well. The camera is locked off, same framing as picture 1.",
+     "before": "the yellow flag is up beside the door",
+     "shows": "cờ đang treo nghĩa là vẫn ổn",
+     "refs": "day co",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 6,
+     "on": "You can agree",
+     "frame": "Evening in a cosy cream living room, warm lamp. the same Black American woman about 75, short curly grey hair, lilac cardigan, white blouse, grey trousers, and the same Black American woman about 40, curly black hair, teal sweater, blue jeans, stand side by side at a window with a plain white blind pulled down, seen from the knees up at the right; the mother's hand is on the lower edge of the blind. The globe stands on the floor near the camera at the left, large, full figure, looking up at them.",
+     "prompt": "The mother raises the blind halfway in one smooth move and looks at her daughter. The daughter nods and smiles: that is our sign. The globe smiles. The camera is locked off, same framing as picture 1.",
+     "before": "the mother's hand holds the lower edge of the blind",
+     "shows": "hai mẹ con hẹn nhau: kéo rèm là mẹ ổn",
+     "refs": "mecon",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w6",
+   "narration": "We begin in Japan, and then we keep walking. One country at a time. One small thing you can use at home.",
+   "narration_vi": "Ta bắt đầu ở Nhật, rồi cứ thế đi tiếp. Mỗi lần một nước. Mỗi lần một điều nhỏ dùng được ở nhà.",
+   "takes": [
+    {
+     "seconds": 6,
+     "on": "We begin",
+     "frame": "A quiet old Japanese village street in spring morning light, dark wooden houses with tiled roofs, pink cherry blossom, mountains behind, nobody there. The globe stands in the middle of the empty street, large, full figure, seen from behind, its brown backpack facing us.",
+     "prompt": "The globe turns its head and looks back at us over its shoulder, nods once as if to say come on, and takes two small steps up the street. The camera is locked off, same framing as picture 1.",
+     "before": "the street is empty, no cars",
+     "shows": "khởi hành ở Nhật",
+     "refs": "",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 6,
+     "on": "One country",
+     "frame": "A wide green mountain path that climbs to a broad safe grassy ridge, morning sun, far blue mountains, a lake and a small unknown town in the next valley. The globe walks on the wide path, large, at the middle left, seen from the side. The globe is completely alone, no person anywhere in the picture.",
+     "prompt": "The globe, all alone, walks along the wide path with a few quick little steps, stops on the grass and looks out at the new valley, amazed. No person appears. The camera follows gently.",
+     "before": "the path is wide and safe, a new valley lies ahead",
+     "shows": "đi tiếp sang vùng đất mới",
+     "refs": "",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 4,
+     "on": "One small",
+     "frame": "Bright New York kitchen, dark green cupboards, wooden floor. The same Black American woman about 40, curly black hair, teal sweater, blue jeans, sits on the floor at the right, legs crossed, smiling, curious. The globe stands on the floor at the left near the camera, large, full figure, its open brown backpack on the floor between them. One white mitten of the globe holds the thin wooden stick of one small plain yellow cloth flag; the lower end of the stick is still inside the open backpack.",
+     "prompt": "A cheerful moment in a kitchen. The little felt globe character lifts the yellow flag up out of the brown bag and shows it. The seated woman looks at the flag and smiles. The bag stays where it is. The camera stays still.",
+     "before": "the stick of the small yellow flag stands inside the open backpack, the globe's mitten is around the stick",
+     "shows": "Pip lấy từ ba lô ra một điều nhỏ cho người ở nhà",
+     "refs": "goi",
+     "cast": []
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "w7",
+   "narration": "Welcome to Pip Meets the World. Subscribe if you would like to come along. I will see you on the road.",
+   "narration_vi": "Chào mừng bạn đến với Pip Meets the World. Bấm đăng ký nếu bạn muốn đi cùng. Hẹn gặp bạn trên đường.",
+   "takes": [
+    {
+     "seconds": 6,
+     "on": "Welcome to",
+     "frame": "The globe alone, very large in the middle of the picture, full figure, on the sunny wooden porch of a small white house, the light-blue front door wide open behind it with warm light inside, looking straight into the camera with a small closed smile.",
+     "prompt": "The globe opens both arms wide to us in welcome, then holds one mitten out toward us as an invitation. The camera is locked off, same framing as picture 1.",
+     "before": "the door behind it is open, the globe looks into the camera",
+     "shows": "Pip dang tay mời vào",
+     "refs": "hien pip",
+     "cast": [
+      "_mascot/A_globe.png"
+     ]
+    },
+    {
+     "seconds": 6,
+     "on": "I will see",
+     "frame": "A sunny country road that winds away between green fields toward far mountains, golden evening light, no cars, no people. There is ONE single globe in the whole picture, large, in the middle, standing on the grassy side of the road at a slight angle: we see its brown backpack at the left edge of its body and its face turned to us at the right, smiling. No second globe, no second puppet anywhere.",
+     "prompt": "Sunset on a quiet country lane. The little felt globe character looks at us, smiles and lifts its near mitten in a friendly goodbye. The grass moves softly in the wind. The camera stays still.",
+     "before": "the road is empty, the globe looks back at us",
+     "shows": "hẹn gặp lại trên đường",
+     "refs": "",
+     "cast": []
+    }
+   ],
+   "pause": 1.0
+  }
+ ]
+}

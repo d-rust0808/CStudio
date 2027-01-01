@@ -40,3 +40,11 @@ node_modules/
 /workspace_projects/_mascot/_flow_upload_jpg/
 # Mau giong chua ro giay phep
 /workspace_projects/_voice/jenny.wav
+
+# Media cua video chao mung: qua nang
+/workspace_projects/_kenh/chao_mung/*/
+!/workspace_projects/_kenh/chao_mung/mau/
+# Tai khoan nao dang nghi la chuyen rieng cua may nay
+/workspace_projects/_kenh/telegram_nghi.json
+# Mau giong thu, chua dung
+/workspace_projects/_voice/hifi_*.wav

@@ -35,6 +35,7 @@ from backend.providers.base import ProviderBusy, ProviderError, VideoProvider
 
 # The session file gives access to the whole Telegram account: kept outside the folder served at /media.
 PRIVATE_DIR = ROOT_DIR / ".telegram"
+RESTING = ROOT_DIR / "workspace_projects" / "_kenh" / "telegram_nghi.json"  # {"nghi": [2]}: accounts the owner uses elsewhere
 REPLY_SECONDS = 30.0
 POLL_SECONDS = 1.5
 _PENDING_SECONDS = 3600
@@ -51,9 +52,10 @@ _JOB_CODE = re.compile(r"(?i:job|mã|hoàn thành)[^\w\n]{0,8}(?=[\w-]*\d)([A-Za
 
 
 def account_dirs() -> list[Path]:
-    """The folders of the accounts that have logged in: the first one in .telegram, the others in .telegram/2, /3..."""
+    """The folders of the logged-in accounts we may use: the first one in .telegram, the others in .telegram/2, /3..."""
+    resting = json.loads(RESTING.read_text(encoding="utf-8-sig"))["nghi"] if RESTING.is_file() else []
     others = sorted((p for p in PRIVATE_DIR.glob("*") if p.name.isdigit()), key=lambda p: int(p.name))
-    return [p for p in (PRIVATE_DIR, *others) if (p / "bot.json").is_file()]
+    return [p for n, p in ((1, PRIVATE_DIR), *((int(p.name), p) for p in others)) if n not in resting and (p / "bot.json").is_file()]
 
 
 def _text(message: Any) -> str:

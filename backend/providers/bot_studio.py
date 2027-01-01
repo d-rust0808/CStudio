@@ -25,9 +25,12 @@ _PANEL = {
 _BUTTON = {"image": r"^\W*tạo ảnh\W*$", "video": r"^\W*tạo video\W*$"}
 MAX_CAPTION = 1024
 MAX_REFERENCES = 14
-WAIT_SECONDS = 900
-# The lengths the bot sells. An action filmed for longer than it takes is repeated to fill the time.
-LENGTHS = (4, 6, 8, 10, 15)
+# The first Omni clip took 28 minutes (31/12/2026); giving up earlier orders the same clip twice.
+WAIT_SECONDS = 2700
+# The lengths a film may ask for. An action filmed for longer than it takes is repeated to fill the time.
+LENGTHS = (3, 4, 5, 6, 8, 10, 12, 15)
+# Since 31/12/2026 (Google Omni 1.2 Flash) the bot no longer sells 4 seconds: the next length up is filmed and cut short.
+INSTEAD = {4: 5}
 
 
 class Refused(ProviderError):
@@ -82,6 +85,7 @@ class BotStudio:
         if len(prompt) > MAX_CAPTION:
             raise ProviderError(f"Mô tả dài {len(prompt)} ký tự, bot nhận tối đa {MAX_CAPTION}")
         started = time.monotonic()
+        seconds = INSTEAD.get(seconds, seconds)
         async with self._chat_lock:
             code = await self._order(kind, prompt, (references or [])[:MAX_REFERENCES], seconds)
             result = self._waiting.setdefault(code, asyncio.get_running_loop().create_future())
@@ -129,7 +133,8 @@ class BotStudio:
                 return code
             text = _text(answer)
             self._notify(f"bot trả lời: {text[:200]}")
-            if re.search(r"vi phạm|chính sách|nhạy cảm", text, re.IGNORECASE):
+            # "Không tạo được" is an answer to this very order: sending it again would break the channel's no-resend rule.
+            if re.search(r"vi phạm|chính sách|nhạy cảm|không tạo được", text, re.IGNORECASE):
                 raise Refused(text[:200])
             await asyncio.sleep(10 * (attempt + 1))  # an order from outside this run is still being made
         raise ProviderError("Bot đang bận, không nhận thêm đơn")
@@ -190,7 +195,7 @@ class BotStudio:
                         continue
                     self._claimed.add(media.id)
                     self._waiting[code].set_result(media)
-                elif not re.search(r"Đang|hàng", text):
+                elif not re.search(r"Đang|hàng|⏳|running|queued|pending", text, re.IGNORECASE):  # progress is not a refusal
                     self._waiting[code].set_exception(Refused(text[:200]))
 
 

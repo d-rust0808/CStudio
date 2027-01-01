@@ -1,3 +1,60 @@
+# Bản cập nhật 29/12/2026: vì sao ít người xem, sửa gì trước (CHỜ CHỦ KÊNH DUYỆT)
+
+Phần dưới là bản ngày 27/12. Chỗ nào khác nhau thì theo bản này.
+
+## Số thật (YouTube Studio, khoảng 10 giờ 25 sáng 29/12)
+
+| | Đã đăng | Hiện ảnh bìa | Tỷ lệ bấm | Lượt xem | Xem trung bình | Đăng ký |
+|---|---|---|---|---|---|---|
+| Tập 1, hay quên | 3,6 ngày | 1.200 | 2,8% | 111 | 5:34 (33%) | +2 |
+| Tập 2, mẹ sống một mình | 2,8 ngày | 97 | 0% | 0 | chưa có | 0 |
+| Tập 3, bếp gọn | 19 giờ | 560 | 2,3% | 31 | 2:50 (19%) | 0 |
+| Short tập 1, 92 giây | 35 giờ | | 86,7% ở lại | 17 | 0:31 | +1 |
+| Short tập 2, 108 giây | 34 giờ | | 61,3% ở lại | 36 | 0:46 (43%) | 0 |
+
+- Mẫu rất nhỏ. Tập 1 không tệ so với kênh mới: mức giữa của kênh nhỏ đo ngày 27/12 khoảng 150 lượt một video.
+- Tập 2: 97 lần hiện mà không ai bấm vẫn có thể là xui. Tên và bìa đã đổi 28/12, chưa đủ số để so.
+- Short tập 2 có 36 lượt nhưng tập 2 vẫn 0 lượt: chưa ai đi từ Short sang phim dài.
+- Short tập 2 rơi từ trên 100% xuống khoảng 40% trong chừng 12 giây đầu, sau đó gần như đi ngang.
+- Phim được đề xuất cạnh "Old Person Smell?" và "15 Things Every Senior Should Do": hợp với đoán người xem đã lớn tuổi, chưa phải bằng chứng.
+
+## Lỗi lớn nhất mình kiểm soát được: mẹo tới quá trễ
+
+| Phim của mình | Mẹo đầu tiên làm theo được |
+|---|---|
+| Tập 1, tên hứa "mẹo 3 giây" | 11:35 |
+| Tập 2 | 12:28 (cách làm cho mẹ mình) |
+| Tập 3 | 2:27 |
+| Tập 4 (công khai 29/12/2026 lúc 23:10, `Tjb7appQpyU`; chủ kênh chọn giữ nguyên phim) | 4:30 |
+| Tập 5 (công khai 30/12/2026 lúc 20:51, `_r_Sf5D8vF8`; đăng nguyên bản) | 6:36, phần chính 10:18 |
+| Tập 6 (chưa đăng) | 8:39 |
+
+| Video ăn khách cùng ngách | Lượt xem | Mẹo đầu tiên |
+|---|---|---|
+| 16 Japanese Winter Home Secrets (yqK8hvEDotA) | 768 nghìn | khoảng 0:20 |
+| 10 Japanese Habits to Never Have a Messy Home (w7dklKwuLL8) | 1,4 triệu | khoảng 0:43 |
+| 11 Japanese Decluttering Lessons (W49G8vPCQQQ) | 2 triệu | khoảng 0:47 |
+| Old Person Smell? (M_5jwJV1zNw, 4 nghìn đăng ký) | 1 triệu | khoảng 1:20 |
+
+Đọc từ phụ đề công khai, không xem video. Đây là video đã thắng nên không chứng minh mẹo sớm là nguyên nhân. Có một video 1,4 triệu lượt (unAUMhTxAVM) hơn 2 phút chưa vào mẹo.
+
+## Sửa gì
+
+1. **Trả lời hứa của tên phim trước phút 1:30.** Người xem làm được ngay. Phần còn lại kể vì sao nó hiệu quả, nó đến từ đâu, chỗ nào hay sai. Không biến thành danh sách.
+2. **Thêm đoạn mẹo sớm vào tập 6 trước khi đăng** (đề nghị, chờ duyệt; tập 4 và 5 đã đăng nguyên bản). Mỗi phim một hai đoạn mới, phần cũ giữ nguyên.
+3. **Short vẫn tóm trọn phim, rút còn khoảng 55 giây.** 34 Short xem nhiều nhất trong 242 Short tìm được: mức giữa khoảng 41 giây.
+4. **Mỗi tuần nhiều nhất hai phim dài.** Tập 4 đã đăng 29/12 (chủ kênh muốn đăng ngay, không hẹn giờ), tập 5 đã đăng 30/12, tập 6 khoảng 10/1.
+5. **Không xóa, không đăng lại** tập 1, 2, 3.
+
+## Khi nào biết là đúng hay sai
+
+- Sau 7 ngày của tập 4, 5, 6: xem trung bình từ 40%, bấm từ 4%.
+- Xem lâu hơn mà bấm vẫn dưới 3%: việc tiếp theo là làm lại ảnh bìa và tên, không sửa phim nữa.
+- Cả ba tập đều dưới 25% dù mẹo đã lên sớm: lỗi ở cách kể hoặc chủ đề, lúc đó mới bàn đổi hướng.
+- Hai Short 55 giây vẫn không ai đăng ký, không ai sang phim dài: dừng Short.
+
+---
+
 # Chiến lược kênh Pip Meets the World (khám ngày 27/12/2026, CHỜ CHỦ KÊNH DUYỆT)
 
 Đây là đề nghị. Hướng đã khóa trong `AGENTS.md` giữ nguyên; bản này chỉ chọn rõ hơn kênh nói **với ai** và **về chuyện gì trước**.
@@ -60,8 +117,9 @@
 | Khi nào | Việc |
 |---|---|
 | 29/12 | Tập 3, bếp gọn |
-| 1/1 | Tập 4, sổ chi tiêu: đúng ngày đầu năm |
-| khoảng 6-8/1 | Tập 5, nhà lạnh: đang giữa mùa, để trễ là mất lợi thế |
+| 29/12, 23:10 giờ Việt Nam | Tập 4, sổ chi tiêu: đã công khai, `Tjb7appQpyU` |
+| 30/12, 0:20 giờ Việt Nam | Short 4, tóm trọn tập 4: đã công khai, `M210UhgKfBg` |
+| 30/12, 20:51 giờ Việt Nam | Tập 5, nhà lạnh: đã công khai, `_r_Sf5D8vF8` |
 | từ giữa tháng 1 | Mỗi tuần một tập, nước mới, ba tập |
 
 Giữ thứ tự 3, 4, 5: cuối tập 4 hẹn "một căn nhà đêm đông", cuối tập 5 hẹn đi nơi mới. Không đăng dồn hằng ngày.

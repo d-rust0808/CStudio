@@ -41,7 +41,7 @@ class Chat:
             self.length = text if text.endswith("s") else self.length
             done = "Xong" in text
             panel.raw_text = f"BẢNG ĐIỀU KHIỂN · TẠO VIDEO\nCấu hình: 16:9 · {self.length}" if done else f"THÔNG SỐ\n⏱ Thời lượng: {self.length}"
-            panel.buttons = [[button(b) for b in (["⚙️ Cấu Hình"] if done else ["4s", "6s", "15s", "✅ Xong / Xem yêu cầu"])]]
+            panel.buttons = [[button(b) for b in (["⚙️ Cấu Hình"] if done else ["5s", "6s", "15s", "✅ Xong / Xem yêu cầu"])]]
             return
         kind = "TẠO ẢNH" if "Ảnh" in text else "TẠO VIDEO"
         self.say(f"BẢNG ĐIỀU KHIỂN · {kind}\nCấu hình: 1080p · 16:9 · {self.length}", [["⚙️ Cấu Hình"]])
@@ -126,7 +126,7 @@ def test_the_length_of_a_clip_is_set_in_the_bot_before_the_order(connect, tmp_pa
             await studio.make("video", "scene", tmp_path / "x.mp4", [], 7)
 
     connect(chat, work)
-    assert chat.orders == 4 and [p for p in chat.pressed if p.endswith("s")] == ["6s", "4s"]
+    assert chat.orders == 4 and [p for p in chat.pressed if p.endswith("s")] == ["6s", "5s"]
 
 
 def test_a_slow_bot_that_answers_only_with_the_finished_file_is_understood(connect, tmp_path):
@@ -232,12 +232,15 @@ def test_an_account_that_keeps_failing_is_set_aside(monkeypatch, tmp_path):
 def test_accounts_are_found_in_their_own_folders(monkeypatch, tmp_path):
     from backend.providers import telegram_bot
 
+    monkeypatch.setattr(telegram_bot, "RESTING", tmp_path / "nghi.json")
     monkeypatch.setattr(telegram_bot, "PRIVATE_DIR", tmp_path)
     for name in ("", "2", "10", "3", "notes"):
         (tmp_path / name).mkdir(exist_ok=True)
         if name != "3":
             (tmp_path / name / "bot.json").write_text("{}", encoding="utf-8")
     assert telegram_bot.account_dirs() == [tmp_path, tmp_path / "2", tmp_path / "10"]
+    (tmp_path / "nghi.json").write_text('{"nghi": [2]}', encoding="utf-8")
+    assert telegram_bot.account_dirs() == [tmp_path, tmp_path / "10"]
 
 
 def test_find_button_takes_a_compiled_pattern():
